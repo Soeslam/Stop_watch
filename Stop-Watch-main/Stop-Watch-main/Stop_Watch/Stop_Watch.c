@@ -2,7 +2,7 @@
  ============================================================================
  File Name   : Stop_Watch.c
  Project     : Stop Watch (Mini Project 2)
- Author      : Ahmed Ali
+ Author      : Eslam Gamal
  Date        : 12 Sept 2023
  ============================================================================
  */
